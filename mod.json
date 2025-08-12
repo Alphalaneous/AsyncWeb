@@ -1,12 +1,12 @@
 {
-	"geode": "4.3.1",
+	"geode": "4.7.0",
 	"gd": {
 		"win": "2.2074",
 		"mac": "2.2074",
 		"android": "2.2074",
 		"ios": "2.2074"
 	},
-	"version": "v0.1.4",
+	"version": "v0.1.5",
 	"id": "alphalaneous.asyncweb",
 	"name": "AsyncWeb",
 	"developer": "Alphalaneous",
